@@ -1,90 +1,196 @@
-  <!doctype html>
-  <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policy - X-Space</title>
-  </head>
-  <body style="max-width:800px;margin:40px auto;padding:0 16px;line-height:1.6;font-family:Arial,sans-serif;">
-    <h1>Privacy Policy for X-Space</h1>
-    <p>Effective date: 2026-02-25</p>
-    <p>
- # Privacy Policy for X-Space
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy - X-Space</title>
+  <meta name="description" content="Privacy Policy for the X-Space Chrome extension." />
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --line: #e5e7eb;
+      --link: #0f62fe;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main {
+      width: min(920px, 100%);
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 21px;
+      line-height: 1.3;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+    p { margin: 10px 0; }
+    ul { margin: 8px 0 12px 22px; padding: 0; }
+    li { margin: 6px 0; }
+    .meta {
+      color: var(--muted);
+      margin: 0 0 18px;
+      font-size: 14px;
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      background: #f3f4f6;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Privacy Policy for X-Space</h1>
+      <p class="meta"><strong>Effective date:</strong> February 25, 2026</p>
 
-  Effective date: 2026-02-25
+      <p>
+        This Privacy Policy explains how X-Space ("the extension", "we", "our") handles information when you use the
+        X-Space Chrome extension.
+      </p>
 
-  X-Space ("we", "our", "the extension") is a Chrome extension that helps users sync and search their own X (Twitter) content and optionally generate AI summaries/replies.
+      <h2>1. What X-Space Does</h2>
+      <p>
+        X-Space helps users sync and search their own X (Twitter) content locally, and optionally generate AI summaries
+        and reply drafts for selected tweets.
+      </p>
 
-  ## 1. Data We Process
+      <h2>2. Information We Process</h2>
+      <h3>2.1 Content from X pages you use</h3>
+      <ul>
+        <li>Tweet text, author/handle, tweet URL</li>
+        <li>Quoted tweet text and quoted author</li>
+        <li>Card/article metadata (title, description, URL, image URL)</li>
+        <li>Media metadata (counts and media URLs)</li>
+        <li>Sync metadata (tweet IDs, source type, timestamps)</li>
+      </ul>
 
-  We process the following data to provide core features:
+      <h3>2.2 Settings you provide</h3>
+      <ul>
+        <li>Language, reply style, provider, base URL, and model preferences</li>
+        <li>Optional X handle for likes / own tweets sync</li>
+      </ul>
 
-  1. Website content (from x.com / twitter.com pages you choose to use):
-  - Tweet text, author/handle, tweet URL
-  - Quoted tweet text, card title/description/URL, media URLs
-  - Sync metadata (source, timestamps, IDs)
+      <h3>2.3 API credentials you provide</h3>
+      <ul>
+        <li>Your AI API key (encrypted before local storage)</li>
+      </ul>
 
-  2. User-provided settings:
-  - Language, reply style, model/provider preferences
-  - Optional X handle
-  - Optional custom AI base URL and model
+      <h3>2.4 Optional prompt content</h3>
+      <ul>
+        <li>Custom instructions you enter when regenerating a reply</li>
+      </ul>
 
-  3. AI credentials:
-  - Your API key for AI providers (stored encrypted in local browser storage)
+      <h2>3. How We Use Information</h2>
+      <p>Information is processed only for extension functionality requested by you, including:</p>
+      <ul>
+        <li>Syncing bookmarks, likes, and/or own tweets</li>
+        <li>Local indexing, searching, and browsing of synced data</li>
+        <li>Generating AI summaries and reply drafts when you explicitly trigger AI actions</li>
+        <li>Exporting Markdown summaries and JSON backups when you explicitly request export</li>
+      </ul>
 
-  4. User-provided prompts:
-  - Optional custom instructions when regenerating replies
+      <h2>4. Storage and Retention</h2>
+      <ul>
+        <li>Data is stored in Chrome extension storage (<code>chrome.storage</code>).</li>
+        <li>Synced tweet data and API keys are not uploaded to a X-Space backend service.</li>
+        <li>You can clear synced data at any time from extension settings.</li>
+        <li>You can export/import your local data using built-in backup tools.</li>
+      </ul>
 
-  ## 2. How We Use Data
+      <h2>5. Data Sharing and Third Parties</h2>
+      <ul>
+        <li>We do not sell personal data.</li>
+        <li>We do not use your data for advertising.</li>
+        <li>
+          When you trigger AI features, relevant content (for example, tweet text and optional prompt) is sent to your
+          selected AI provider endpoint (such as OpenAI, Anthropic/Claude, or a custom endpoint you configure).
+        </li>
+      </ul>
 
-  We use data only to provide extension functionality:
-  - Sync and locally index your selected X data
-  - Let you search and browse synced data offline
-  - Generate AI summaries and reply drafts when you explicitly request it
-  - Export Markdown/backup files when you explicitly request it
+      <h2>6. Security</h2>
+      <ul>
+        <li>API keys are encrypted with Web Crypto (AES-GCM) before local storage.</li>
+        <li>Default AI provider endpoints use HTTPS.</li>
+        <li>
+          If you use a custom AI endpoint, you are responsible for reviewing that endpoint's privacy and security
+          practices.
+        </li>
+      </ul>
 
-  ## 3. Data Sharing and Third Parties
+      <h2>7. Your Choices and Controls</h2>
+      <ul>
+        <li>You control whether to sync data and which source to sync.</li>
+        <li>You control whether to use AI features.</li>
+        <li>You control which provider/model/endpoint to use.</li>
+        <li>You can clear local data and remove API keys at any time.</li>
+      </ul>
 
-  We do not sell user data.
+      <h2>8. Children's Privacy</h2>
+      <p>
+        X-Space is not directed to children under 13, and we do not knowingly collect personal information from children.
+      </p>
 
-  When you use AI features, relevant content (tweet text, author, and optional prompt) is sent to the AI provider you configured (for example OpenAI or Anthropic/Claude, or your custom endpoint) to generate results.
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised
+        effective date.
+      </p>
 
-  Outside of user-initiated AI requests, data is stored locally in your browser and is not sent to our servers (we do not operate a backend for extension data processing).
+      <h2>10. Contact</h2>
+      <p>
+        Project repository:
+        <a href="https://github.com/cloudtrekcn/x-space">https://github.com/cloudtrekcn/x-space</a>
+      </p>
+      <p>
+        Support:
+        <a href="https://github.com/cloudtrekcn/x-space/issues">https://github.com/cloudtrekcn/x-space/issues</a>
+      </p>
 
-  ## 4. Storage, Retention, and Deletion
-
-  - Synced data and settings are stored in Chrome storage on your device/account.
-  - You can delete synced data at any time from extension settings.
-  - You can export/import backup files using built-in controls.
-  - Uninstalling the extension removes local extension data according to Chrome behavior.
-
-  ## 5. Security
-
-  - API keys are encrypted before local storage (AES-GCM via Web Crypto).
-  - Default AI endpoints use HTTPS.
-  - If you configure a custom endpoint, you are responsible for its security and privacy practices.
-
-  ## 6. Your Controls
-
-  You control:
-  - Whether to sync data
-  - Whether to use AI features
-  - Which provider/endpoint/model to use
-  - When to export/import/delete local data
-
-  ## 7. Children's Privacy
-
-  X-Space is not directed to children under 13, and we do not knowingly collect personal data from children.
-
-  ## 8. Changes to This Policy
-
-  We may update this policy from time to time. The "Effective date" will be updated accordingly.
-
-  ## 9. Contact
-
-  Developer: [niunux]
-  Email: [niunux@gmail.com]
-  Project page: [https://github.com/cloudtrekcn/x-space]
-    </p>
-  </body>
-  </html>
+      <p class="footer">
+        If you need this policy in another language, create an issue in the repository and we can add a localized
+        version.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
